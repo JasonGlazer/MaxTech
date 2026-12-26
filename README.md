@@ -23,6 +23,7 @@ code. No measures have been ported yet, so the new package does not do anything.
 | `src/maxtech/results.py` | Results database |
 | `src/maxtech/reports.py` | Tables and charts |
 | `tests/` | Automated checks |
+| `docs/project-plan.md` | The project plan: approach, phases, decisions and risks |
 | `docs/porting-map.md` | Where each original function will go |
 
 Models, weather files and simulation outputs are not kept in this repository.
