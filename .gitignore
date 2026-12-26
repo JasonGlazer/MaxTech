@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+
+# Simulation files: keep these on the working drive, not in the repository
+/runs/
+/work/
+*.epw
+*.eso
+*.mtr
+*.err
+*.sqlite
+*.db
+*.7z
+*.zip

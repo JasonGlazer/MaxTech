@@ -1,0 +1,506 @@
+! File generated from Window 7.3
+! edits to frames since only need one and not all fields are present and no ending semicolon.
+! edit names of constructions
+
+
+
+!----------------------------------------------------- 
+!       Window Frames and Dividers Data 
+!----------------------------------------------------- 
+WindowProperty:FrameAndDivider,
+HighPerfFrame,                                   !- User Supplied Frame/Divider Name
+0.057150,                                      !- Frame Width {m}
+,                                              !- Frame Outside Projection {m}
+,                                              !- Frame Insider Projection {m}
+1.926732,                                     !- Frame Conductance {w/m2-K}
+    4,                       !- Ratio of Frame-Edge Glass Conductance to Center-Of-Glass Conductance
+    0.8,                     !- Frame Solar Absorptance
+    0.8,                     !- Frame Visible Absorptance
+    0.9,                     !- Frame Thermal Hemispherical Emissivity
+    DividedLite,             !- Divider Type
+    0.0,                     !- Divider Width {m}
+    0,                       !- Number of Horizontal Dividers
+    0,                       !- Number of Vertical Dividers
+    ,                        !- Divider Outside Projection {m}
+    ,                        !- Divider Inside Projection {m}
+    ,                        !- Divider Conductance {W/m2-K}
+    1,                       !- Ratio of Divider-Edge Glass Conductance to Center-Of-Glass Conductance
+    ,                        !- Divider Solar Absorptance
+    ,                        !- Divider Visible Absorptance
+    0.9;                     !- Divider Thermal Hemispherical Emissivity
+
+
+!       Window Material/Construction file with spectral data in IDF format 
+
+
+!----------------------------------------------------- 
+!       Window Glass Layers 
+!----------------------------------------------------- 
+
+WindowMaterial:Glazing,
+Glass_2157_LayerAvg,                                 !- Layer name : LoE366-6.CIG
+SpectralAverage,                                    !- Optical Data Type
+,                                                   !- Spectral Data name
+0.005720,                                           !- Thickness
+0.267588,                                           !- Solar Transmittance
+3.486733e-001,                                      !- Solar Front Reflectance
+5.483674e-001,                                      !- Solar Back Reflectance
+0.702505,                                           !- Visible Transmittance
+0.065278,                                           !-Visible Front Reflectance
+0.042893,                                           !-Visible Back reflectance
+0.000000,                                           !- IR Transmittance
+0.840000,                                           !-Front Emissivity
+0.022000,                                           !-Back Emissivity
+1.000000;                                           !-Conductivity
+
+
+WindowMaterial:Glazing,
+Glass_1504_LayerAvg,                                 !- Layer name : HM66.SWT
+SpectralAverage,                                    !- Optical Data Type
+,                                                   !- Spectral Data name
+0.000076,                                           !- Thickness
+0.361753,                                           !- Solar Transmittance
+5.532421e-001,                                      !- Solar Front Reflectance
+5.427698e-001,                                      !- Solar Back Reflectance
+0.652184,                                           !- Visible Transmittance
+0.260455,                                           !-Visible Front Reflectance
+0.287705,                                           !-Visible Back reflectance
+0.000000,                                           !- IR Transmittance
+0.038000,                                           !-Front Emissivity
+0.760000,                                           !-Back Emissivity
+0.140187;                                           !-Conductivity
+
+
+WindowMaterial:Glazing,
+Glass_11339_LayerAvg,                                 !- Layer name : PLT ULTRA N DIAMANT 4mm.SGG
+SpectralAverage,                                    !- Optical Data Type
+,                                                   !- Spectral Data name
+0.004000,                                           !- Thickness
+0.627898,                                           !- Solar Transmittance
+2.947830e-001,                                      !- Solar Front Reflectance
+2.966254e-001,                                      !- Solar Back Reflectance
+0.900353,                                           !- Visible Transmittance
+0.046465,                                           !-Visible Front Reflectance
+0.047646,                                           !-Visible Back reflectance
+0.000000,                                           !- IR Transmittance
+0.037000,                                           !-Front Emissivity
+0.837000,                                           !-Back Emissivity
+1.000000;                                           !-Conductivity
+
+
+!----------------------------------------------------------------------
+!         Window Gas Layers
+!----------------------------------------------------------------------
+
+WindowMaterial:Gas,
+Gap_4_W_0_0127,                                     !- gap name - Xenon
+Xenon,                                                !- type
+0.0127;                                             !- thickness
+
+
+!----------------------------------------------------- 
+!       Window Construction 
+!----------------------------------------------------- 
+
+CONSTRUCTION,
+win2157-1505-1504-11339,                                    !- Glazing System name: 2157-1504-1504-11339
+Glass_2157_LayerAvg,                             !- glass name : LoE366-6.CIG
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1504_LayerAvg,                             !- glass name : HM66.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1504_LayerAvg,                             !- glass name : HM66.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_11339_LayerAvg;                             !- glass name : PLT ULTRA N DIAMANT 4mm.SGG
+
+
+
+
+!       Window Material/Construction file with spectral data in IDF format 
+
+
+!----------------------------------------------------- 
+!       Window Glass Layers 
+!----------------------------------------------------- 
+
+WindowMaterial:Glazing,
+Glass_5435_LayerAvg,                                 !- Layer name : SB72 Starphire_6.PPG
+SpectralAverage,                                    !- Optical Data Type
+,                                                   !- Spectral Data name
+0.005664,                                           !- Thickness
+0.306959,                                           !- Solar Transmittance
+5.131364e-001,                                      !- Solar Front Reflectance
+5.745953e-001,                                      !- Solar Back Reflectance
+0.775246,                                           !- Visible Transmittance
+0.076844,                                           !-Visible Front Reflectance
+0.060997,                                           !-Visible Back reflectance
+0.000000,                                           !- IR Transmittance
+0.840000,                                           !-Front Emissivity
+0.022000,                                           !-Back Emissivity
+1.000345;                                           !-Conductivity
+
+
+!----------------------------------------------------- 
+!       Window Construction 
+!----------------------------------------------------- 
+
+CONSTRUCTION,
+win5435-1504-1504-11339,                                    !- Glazing System name: 5435-1504-1504-11339
+Glass_5435_LayerAvg,                             !- glass name : SB72 Starphire_6.PPG
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1504_LayerAvg,                             !- glass name : HM66.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1504_LayerAvg,                             !- glass name : HM66.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_11339_LayerAvg;                             !- glass name : PLT ULTRA N DIAMANT 4mm.SGG
+
+
+!       Window Material/Construction file with spectral data in IDF format 
+
+
+!----------------------------------------------------- 
+!       Window Glass Layers 
+!----------------------------------------------------- 
+
+WindowMaterial:Glazing,
+Glass_102_LayerAvg,                                 !- Layer name : CLEAR_3.DAT
+SpectralAverage,                                    !- Optical Data Type
+,                                                   !- Spectral Data name
+0.003048,                                           !- Thickness
+0.833848,                                           !- Solar Transmittance
+7.476376e-002,                                      !- Solar Front Reflectance
+7.485449e-002,                                      !- Solar Back Reflectance
+0.899260,                                           !- Visible Transmittance
+0.082563,                                           !-Visible Front Reflectance
+0.082564,                                           !-Visible Back reflectance
+0.000000,                                           !- IR Transmittance
+0.840000,                                           !-Front Emissivity
+0.840000,                                           !-Back Emissivity
+1.000000;                                           !-Conductivity
+
+
+!----------------------------------------------------- 
+!       Window Construction 
+!----------------------------------------------------- 
+
+CONSTRUCTION,
+win102-1504-1504-102,                                    !- Glazing System name: 102-1504-1504-102
+Glass_102_LayerAvg,                             !- glass name : CLEAR_3.DAT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1504_LayerAvg,                             !- glass name : HM66.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1504_LayerAvg,                             !- glass name : HM66.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_102_LayerAvg;                             !- glass name : CLEAR_3.DAT
+
+
+!       Window Material/Construction file with spectral data in IDF format 
+
+
+!----------------------------------------------------- 
+!       Window Glass Layers 
+!----------------------------------------------------- 
+
+WindowMaterial:Glazing,
+Glass_5439_LayerAvg,                                 !- Layer name : SB70XL Strph-6.PPG
+SpectralAverage,                                    !- Optical Data Type
+,                                                   !- Spectral Data name
+0.005664,                                           !- Thickness
+0.280706,                                           !- Solar Transmittance
+5.085735e-001,                                      !- Solar Front Reflectance
+5.616392e-001,                                      !- Solar Back Reflectance
+0.718492,                                           !- Visible Transmittance
+0.075627,                                           !-Visible Front Reflectance
+0.058509,                                           !-Visible Back reflectance
+0.000000,                                           !- IR Transmittance
+0.838000,                                           !-Front Emissivity
+0.018000,                                           !-Back Emissivity
+1.000345;                                           !-Conductivity
+
+
+WindowMaterial:Glazing,
+Glass_1505_LayerAvg,                                 !- Layer name : HM77.SWT
+SpectralAverage,                                    !- Optical Data Type
+,                                                   !- Spectral Data name
+0.000076,                                           !- Thickness
+0.476448,                                           !- Solar Transmittance
+4.348147e-001,                                      !- Solar Front Reflectance
+4.219419e-001,                                      !- Solar Back Reflectance
+0.778163,                                           !- Visible Transmittance
+0.144186,                                           !-Visible Front Reflectance
+0.164511,                                           !-Visible Back reflectance
+0.000000,                                           !- IR Transmittance
+0.052000,                                           !-Front Emissivity
+0.760000,                                           !-Back Emissivity
+0.140187;                                           !-Conductivity
+
+
+WindowMaterial:Glazing,
+Glass_14042_LayerAvg,                                 !- Layer name : LuxarEW6.GTS
+SpectralAverage,                                    !- Optical Data Type
+,                                                   !- Spectral Data name
+0.005800,                                           !- Thickness
+0.832639,                                           !- Solar Transmittance
+1.318371e-001,                                      !- Solar Front Reflectance
+1.318371e-001,                                      !- Solar Back Reflectance
+0.990469,                                           !- Visible Transmittance
+0.003354,                                           !-Visible Front Reflectance
+0.003354,                                           !-Visible Back reflectance
+0.000000,                                           !- IR Transmittance
+0.840000,                                           !-Front Emissivity
+0.840000,                                           !-Back Emissivity
+1.000000;                                           !-Conductivity
+
+
+!----------------------------------------------------- 
+!       Window Construction 
+!----------------------------------------------------- 
+
+CONSTRUCTION,
+win5439-1505-1505-14042,                                    !- Glazing System name: 5439-1505-1505-14042
+Glass_5439_LayerAvg,                             !- glass name : SB70XL Strph-6.PPG
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1505_LayerAvg,                             !- glass name : HM77.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1505_LayerAvg,                             !- glass name : HM77.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_14042_LayerAvg;                             !- glass name : LuxarEW6.GTS
+
+
+
+!       Window Material/Construction file with spectral data in IDF format 
+
+
+!----------------------------------------------------- 
+!       Window Glass Layers 
+!----------------------------------------------------- 
+
+WindowMaterial:Glazing,
+Glass_6229_LayerAvg,                                 !- Layer name : VE152m.vir
+SpectralAverage,                                    !- Optical Data Type
+,                                                   !- Spectral Data name
+0.005660,                                           !- Thickness
+0.395522,                                           !- Solar Transmittance
+3.786321e-001,                                      !- Solar Front Reflectance
+4.506170e-001,                                      !- Solar Back Reflectance
+0.791544,                                           !- Visible Transmittance
+0.051433,                                           !-Visible Front Reflectance
+0.041401,                                           !-Visible Back reflectance
+0.000000,                                           !- IR Transmittance
+0.840261,                                           !-Front Emissivity
+0.039682,                                           !-Back Emissivity
+1.000000;                                           !-Conductivity
+
+
+!----------------------------------------------------- 
+!       Window Construction 
+!----------------------------------------------------- 
+
+CONSTRUCTION,
+win6229-1505-1505-14042,                                    !- Glazing System name: 6229-1505-1505-14042
+Glass_6229_LayerAvg,                             !- glass name : VE152m.vir
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1505_LayerAvg,                             !- glass name : HM77.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1505_LayerAvg,                             !- glass name : HM77.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_14042_LayerAvg;                             !- glass name : LuxarEW6.GTS
+
+
+!       Window Material/Construction file with spectral data in IDF format 
+
+
+!----------------------------------------------------- 
+!       Window Glass Layers 
+!----------------------------------------------------- 
+
+WindowMaterial:Glazing,
+Glass_3412_LayerAvg,                                 !- Layer name : SNX6227C5.grd
+SpectralAverage,                                    !- Optical Data Type
+,                                                   !- Spectral Data name
+0.004623,                                           !- Thickness
+0.260537,                                           !- Solar Transmittance
+4.046582e-001,                                      !- Solar Front Reflectance
+5.459960e-001,                                      !- Solar Back Reflectance
+0.690723,                                           !- Visible Transmittance
+0.071249,                                           !-Visible Front Reflectance
+0.045077,                                           !-Visible Back reflectance
+0.000000,                                           !- IR Transmittance
+0.840000,                                           !-Front Emissivity
+0.020395,                                           !-Back Emissivity
+1.000345;                                           !-Conductivity
+
+
+WindowMaterial:Glazing,
+Glass_2520_LayerAvg,                                 !- Layer name : SCL_PS7.CPF
+SpectralAverage,                                    !- Optical Data Type
+,                                                   !- Spectral Data name
+0.000178,                                           !- Thickness
+0.864754,                                           !- Solar Transmittance
+8.571526e-002,                                      !- Solar Front Reflectance
+8.618540e-002,                                      !- Solar Back Reflectance
+0.888887,                                           !- Visible Transmittance
+0.090991,                                           !-Visible Front Reflectance
+0.090646,                                           !-Visible Back reflectance
+0.000000,                                           !- IR Transmittance
+0.910000,                                           !-Front Emissivity
+0.920000,                                           !-Back Emissivity
+0.152302;                                           !-Conductivity
+
+
+!----------------------------------------------------- 
+!       Window Construction 
+!----------------------------------------------------- 
+
+CONSTRUCTION,
+win3412-2520-2520-11339,                                    !- Glazing System name: 3412-2520-2520-11339
+Glass_3412_LayerAvg,                             !- glass name : SNX6227C5.grd
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_2520_LayerAvg,                             !- glass name : SCL_PS7.CPF
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_2520_LayerAvg,                             !- glass name : SCL_PS7.CPF
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_11339_LayerAvg;                             !- glass name : PLT ULTRA N DIAMANT 4mm.SGG
+
+
+
+!       Window Material/Construction file with spectral data in IDF format 
+
+
+!----------------------------------------------------- 
+!       Window Glass Layers 
+!----------------------------------------------------- 
+
+WindowMaterial:Glazing,
+Glass_1506_LayerAvg,                                 !- Layer name : HM88.SWT
+SpectralAverage,                                    !- Optical Data Type
+,                                                   !- Spectral Data name
+0.000076,                                           !- Thickness
+0.625072,                                           !- Solar Transmittance
+2.684404e-001,                                      !- Solar Front Reflectance
+2.488601e-001,                                      !- Solar Back Reflectance
+0.875375,                                           !- Visible Transmittance
+0.056914,                                           !-Visible Front Reflectance
+0.063447,                                           !-Visible Back reflectance
+0.000000,                                           !- IR Transmittance
+0.110000,                                           !-Front Emissivity
+0.760000,                                           !-Back Emissivity
+0.140187;                                           !-Conductivity
+
+
+!----------------------------------------------------- 
+!       Window Construction 
+!----------------------------------------------------- 
+
+CONSTRUCTION,
+win5439-1506-1506-11339,                                    !- Glazing System name: 5439-1506-1506-11339
+Glass_5439_LayerAvg,                             !- glass name : SB70XL Strph-6.PPG
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1506_LayerAvg,                             !- glass name : HM88.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1506_LayerAvg,                             !- glass name : HM88.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_11339_LayerAvg;                             !- glass name : PLT ULTRA N DIAMANT 4mm.SGG
+
+
+
+
+!       Window Material/Construction file with spectral data in IDF format 
+
+
+!----------------------------------------------------- 
+!       Window Construction 
+!----------------------------------------------------- 
+
+CONSTRUCTION,
+win5435-1506-1506-11339,                                    !- Glazing System name: 5435-1506-1506-11339
+Glass_5435_LayerAvg,                             !- glass name : SB72 Starphire_6.PPG
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1506_LayerAvg,                             !- glass name : HM88.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1506_LayerAvg,                             !- glass name : HM88.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_11339_LayerAvg;                             !- glass name : PLT ULTRA N DIAMANT 4mm.SGG
+
+
+
+
+!       Window Material/Construction file with spectral data in IDF format 
+
+
+!----------------------------------------------------- 
+!       Window Glass Layers 
+!----------------------------------------------------- 
+
+WindowMaterial:Glazing,
+Glass_1511_LayerAvg,                                 !- Layer name : HMTC88.SWT
+SpectralAverage,                                    !- Optical Data Type
+,                                                   !- Spectral Data name
+0.000076,                                           !- Thickness
+0.505881,                                           !- Solar Transmittance
+2.910755e-001,                                      !- Solar Front Reflectance
+2.848597e-001,                                      !- Solar Back Reflectance
+0.800908,                                           !- Visible Transmittance
+0.033112,                                           !-Visible Front Reflectance
+0.020461,                                           !-Visible Back reflectance
+0.000000,                                           !- IR Transmittance
+0.110000,                                           !-Front Emissivity
+0.105000,                                           !-Back Emissivity
+0.140187;                                           !-Conductivity
+
+
+!----------------------------------------------------- 
+!       Window Construction 
+!----------------------------------------------------- 
+
+CONSTRUCTION,
+win102-1511-1511-102,                                    !- Glazing System name: 102-1511-1511-102
+Glass_102_LayerAvg,                             !- glass name : CLEAR_3.DAT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1511_LayerAvg,                             !- glass name : HMTC88.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1511_LayerAvg,                             !- glass name : HMTC88.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_102_LayerAvg;                             !- glass name : CLEAR_3.DAT
+
+
+
+!       Window Material/Construction file with spectral data in IDF format 
+
+
+!----------------------------------------------------- 
+!       Window Glass Layers 
+!----------------------------------------------------- 
+
+WindowMaterial:Glazing,
+Glass_11338_LayerAvg,                                 !- Layer name : PLT ULTRA N DIAMANT 3mm.SGG
+SpectralAverage,                                    !- Optical Data Type
+,                                                   !- Spectral Data name
+0.003000,                                           !- Thickness
+0.630606,                                           !- Solar Transmittance
+2.949227e-001,                                      !- Solar Front Reflectance
+3.010528e-001,                                      !- Solar Back Reflectance
+0.901651,                                           !- Visible Transmittance
+0.046532,                                           !-Visible Front Reflectance
+0.047647,                                           !-Visible Back reflectance
+0.000000,                                           !- IR Transmittance
+0.037000,                                           !-Front Emissivity
+0.837000,                                           !-Back Emissivity
+1.000000;                                           !-Conductivity
+
+
+!----------------------------------------------------- 
+!       Window Construction 
+!----------------------------------------------------- 
+
+CONSTRUCTION,
+win11338-1506-1506-11338,                                    !- Glazing System name: 11338-1506-1506-11338
+Glass_11338_LayerAvg,                             !- glass name : PLT ULTRA N DIAMANT 3mm.SGG
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1506_LayerAvg,                             !- glass name : HM88.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_1506_LayerAvg,                             !- glass name : HM88.SWT
+Gap_4_W_0_0127,                              !- gap name - Xenon
+Glass_11338_LayerAvg;                             !- glass name : PLT ULTRA N DIAMANT 3mm.SGG
+
+
+

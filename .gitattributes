@@ -1,0 +1,2 @@
+# Keep the archived 2015 files byte-for-byte as they were.
+legacy/2015/** -text

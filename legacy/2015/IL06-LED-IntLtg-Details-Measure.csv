@@ -1,0 +1,513 @@
+Building Name,Name,Zone or ZoneList Name,Watts per Zone Floor Area (W/m2),Watts per Zone Floor Area (W/ft2),Possible Space Type,Multiplier
+High-Rise Apartment,G SW Apartment_Lights,G SW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,G NW Apartment_Lights,G NW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,G NE Apartment_Lights,G NE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,G N1 Apartment_Lights,G N1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,G N2 Apartment_Lights,G N2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,G S1 Apartment_Lights,G S1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,G S2 Apartment_Lights,G S2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F2 SW Apartment_Lights,F2 SW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F2 NW Apartment_Lights,F2 NW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F2 SE Apartment_Lights,F2 SE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F2 NE Apartment_Lights,F2 NE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F2 N1 Apartment_Lights,F2 N1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F2 N2 Apartment_Lights,F2 N2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F2 S1 Apartment_Lights,F2 S1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F2 S2 Apartment_Lights,F2 S2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F3 SW Apartment_Lights,F3 SW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F3 NW Apartment_Lights,F3 NW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F3 SE Apartment_Lights,F3 SE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F3 NE Apartment_Lights,F3 NE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F3 N1 Apartment_Lights,F3 N1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F3 N2 Apartment_Lights,F3 N2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F3 S1 Apartment_Lights,F3 S1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F3 S2 Apartment_Lights,F3 S2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F4 SW Apartment_Lights,F4 SW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F4 NW Apartment_Lights,F4 NW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F4 SE Apartment_Lights,F4 SE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F4 NE Apartment_Lights,F4 NE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F4 N1 Apartment_Lights,F4 N1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F4 N2 Apartment_Lights,F4 N2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F4 S1 Apartment_Lights,F4 S1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F4 S2 Apartment_Lights,F4 S2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,M SW Apartment_Lights,M SW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,M NW Apartment_Lights,M NW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,M SE Apartment_Lights,M SE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,M NE Apartment_Lights,M NE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,M N1 Apartment_Lights,M N1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,M N2 Apartment_Lights,M N2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,M S1 Apartment_Lights,M S1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,M S2 Apartment_Lights,M S2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F6 SW Apartment_Lights,F6 SW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F6 NW Apartment_Lights,F6 NW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F6 SE Apartment_Lights,F6 SE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F6 NE Apartment_Lights,F6 NE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F6 N1 Apartment_Lights,F6 N1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F6 N2 Apartment_Lights,F6 N2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F6 S1 Apartment_Lights,F6 S1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F6 S2 Apartment_Lights,F6 S2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F7 SW Apartment_Lights,F7 SW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F7 NW Apartment_Lights,F7 NW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F7 SE Apartment_Lights,F7 SE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F7 NE Apartment_Lights,F7 NE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F7 N1 Apartment_Lights,F7 N1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F7 N2 Apartment_Lights,F7 N2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F7 S1 Apartment_Lights,F7 S1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F7 S2 Apartment_Lights,F7 S2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F8 SW Apartment_Lights,F8 SW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F8 NW Apartment_Lights,F8 NW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F8 SE Apartment_Lights,F8 SE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F8 NE Apartment_Lights,F8 NE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F8 N1 Apartment_Lights,F8 N1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F8 N2 Apartment_Lights,F8 N2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F8 S1 Apartment_Lights,F8 S1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F8 S2 Apartment_Lights,F8 S2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F9 SW Apartment_Lights,F9 SW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F9 NW Apartment_Lights,F9 NW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F9 SE Apartment_Lights,F9 SE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F9 NE Apartment_Lights,F9 NE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F9 N1 Apartment_Lights,F9 N1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F9 N2 Apartment_Lights,F9 N2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F9 S1 Apartment_Lights,F9 S1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,F9 S2 Apartment_Lights,F9 S2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,T SW Apartment_Lights,T SW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,T NW Apartment_Lights,T NW Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,T SE Apartment_Lights,T SE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,T NE Apartment_Lights,T NE Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,T N1 Apartment_Lights,T N1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,T N2 Apartment_Lights,T N2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,T S1 Apartment_Lights,T S1 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,T S2 Apartment_Lights,T S2 Apartment,3.437992854,0.3194,Dormitory - Living Quarters,0.3261
+High-Rise Apartment,G Corridor_Lights,G Corridor,6.048241029,0.5619,Corridor,0.2428
+High-Rise Apartment,F2 Corridor_Lights,F2 Corridor,6.048241029,0.5619,Corridor,0.2428
+High-Rise Apartment,F3 Corridor_Lights,F3 Corridor,6.048241029,0.5619,Corridor,0.2428
+High-Rise Apartment,F4 Corridor_Lights,F4 Corridor,6.048241029,0.5619,Corridor,0.2428
+High-Rise Apartment,M Corridor_Lights,M Corridor,6.048241029,0.5619,Corridor,0.2428
+High-Rise Apartment,F6 Corridor_Lights,F6 Corridor,6.048241029,0.5619,Corridor,0.2428
+High-Rise Apartment,F7 Corridor_Lights,F7 Corridor,6.048241029,0.5619,Corridor,0.2428
+High-Rise Apartment,F8 Corridor_Lights,F8 Corridor,6.048241029,0.5619,Corridor,0.2428
+High-Rise Apartment,F9 Corridor_Lights,F9 Corridor,6.048241029,0.5619,Corridor,0.2428
+High-Rise Apartment,T Corridor_Lights,T Corridor,6.048241029,0.5619,Corridor,0.2428
+High-Rise Apartment,Office_Lights,Office,11.51092535,1.0694,Office - Enclosed,0.3208
+Mid-Rise Apartment,Lighting_GSW,G SW Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_GNW,G NW Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_GNE,G NE Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_GN1,G N1 Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_GN2,G N2 Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_GS1,G S1 Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_GS2,G S2 Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_MSW,M SW Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_MNW,M NW Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_MSE,M SE Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_MNE,M NE Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_MN1,M N1 Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_MN2,M N2 Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_MS1,M S1 Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_MS2,M S2 Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_TSW,T SW Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_TNW,T NW Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_TSE,T SE Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_TNE,T NE Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_TN1,T N1 Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_TN2,T N2 Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_TS1,T S1 Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_TS2,T S2 Apartment,3.779208947,0.3511,Dormitory - Living Quarters,0.3261
+Mid-Rise Apartment,Lighting_GC,G Corridor,5.937372986,0.5516,Corridor,0.2428
+Mid-Rise Apartment,Lighting_MC,M Corridor,5.937372986,0.5516,Corridor,0.2428
+Mid-Rise Apartment,Lighting_TC,T Corridor,5.937372986,0.5516,Corridor,0.2428
+Mid-Rise Apartment,Lighting_Office,Office,11.85214176,1.1011,Office - Enclosed,0.3208
+Hospital,PatRoom1_Mult10_Flr_3_Lights,PatRoom1_Mult10_Flr_3,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom2_Flr_3_Lights,PatRoom2_Flr_3,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom3_Mult10_Flr_3_Lights,PatRoom3_Mult10_Flr_3,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom4_Flr_3_Lights,PatRoom4_Flr_3,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom5_Mult10_Flr_3_Lights,PatRoom5_Mult10_Flr_3,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom6_Flr_3_Lights,PatRoom6_Flr_3,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom7_Mult10_Flr_3_Lights,PatRoom7_Mult10_Flr_3,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom8_Flr_3_Lights,PatRoom8_Flr_3,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom1_Mult10_Flr_4_Lights,PatRoom1_Mult10_Flr_4,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom2_Flr_4_Lights,PatRoom2_Flr_4,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom3_Mult10_Flr_4_Lights,PatRoom3_Mult10_Flr_4,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom4_Flr_4_Lights,PatRoom4_Flr_4,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom5_Mult10_Flr_4_Lights,PatRoom5_Mult10_Flr_4,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom6_Flr_4_Lights,PatRoom6_Flr_4,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom7_Mult10_Flr_4_Lights,PatRoom7_Mult10_Flr_4,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,PatRoom8_Flr_4_Lights,PatRoom8_Flr_4,6.333484644,0.5884,Hospital - Patient Room,0.3261
+Hospital,Dining_Flr_5_Lights,Dining_Flr_5,6.656401944,0.6184,Dining area,0.3097
+Hospital,ICU_NurseStn_Lobby_Flr_2_Lights,ICU_NurseStn_Lobby_Flr_2,9.024462144,0.8384,Hospital - Nurses Station,0.3261
+Hospital,Corridor_Flr_1_Lights,Corridor_Flr_1,9.096580341,0.8451,Hospital - Corridor,0.3083
+Hospital,Corridor_Flr_2_Lights,Corridor_Flr_2,9.096580341,0.8451,Hospital - Corridor,0.3083
+Hospital,Corridor_SE_Flr_3_Lights,Corridor_SE_Flr_3,9.096580341,0.8451,Hospital - Corridor,0.3083
+Hospital,Corridor_NW_Flr_3_Lights,Corridor_NW_Flr_3,9.096580341,0.8451,Hospital - Corridor,0.3083
+Hospital,Corridor_SE_Flr_4_Lights,Corridor_SE_Flr_4,9.096580341,0.8451,Hospital - Corridor,0.3083
+Hospital,Corridor_NW_Flr_4_Lights,Corridor_NW_Flr_4,9.096580341,0.8451,Hospital - Corridor,0.3083
+Hospital,Corridor_Flr_5_Lights,Corridor_Flr_5,9.096580341,0.8451,Hospital - Corridor,0.3083
+Hospital,ER_NurseStn_Lobby_Flr_1_Lights,ER_NurseStn_Lobby_Flr_1,9.132101244,0.8484,Hospital - Nurses Station,0.3261
+Hospital,OR_NurseStn_Lobby_Flr_2_Lights,OR_NurseStn_Lobby_Flr_2,9.218212524,0.8564,Hospital - Nurses Station,0.3261
+Hospital,NurseStn_Lobby_Flr_3_Lights,NurseStn_Lobby_Flr_3,9.218212524,0.8564,Hospital - Nurses Station,0.3261
+Hospital,NurseStn_Lobby_Flr_4_Lights,NurseStn_Lobby_Flr_4,9.218212524,0.8564,Hospital - Nurses Station,0.3261
+Hospital,NurseStn_Lobby_Flr_5_Lights,NurseStn_Lobby_Flr_5,9.218212524,0.8564,Hospital - Nurses Station,0.3261
+Hospital,Lobby_Records_Flr_1_Lights,Lobby_Records_Flr_1,9.401198994,0.8734,Hospital - Corridor,0.3083
+Hospital,PhysTherapy_Flr_3_Lights,PhysTherapy_Flr_3,9.455018544,0.8784,Hospital - Physical Therapy,0.3261
+Hospital,Kitchen_Flr_5_Lights,Kitchen_Flr_5,10.31613134,0.9584,Food Preparation,0.3261
+Hospital,Basement_Lights,Basement,11.60780054,1.0784,Office - Enclosed,0.3208
+Hospital,Office1_Mult4_Flr_1_Lights,Office1_Mult4_Flr_1,11.60780054,1.0784,Office - Enclosed,0.3208
+Hospital,Office1_Flr_5_Lights,Office1_Flr_5,11.60780054,1.0784,Office - Enclosed,0.3208
+Hospital,Office2_Mult5_Flr_5_Lights,Office2_Mult5_Flr_5,11.60780054,1.0784,Office - Enclosed,0.3208
+Hospital,Office3_Flr_5_Lights,Office3_Flr_5,11.60780054,1.0784,Office - Enclosed,0.3208
+Hospital,Office4_Mult6_Flr_5_Lights,Office4_Mult6_Flr_5,11.60780054,1.0784,Office - Enclosed,0.3208
+Hospital,IC_PatRoom1_Mult5_Flr_2_Lights,IC_PatRoom1_Mult5_Flr_2,12.03835694,1.1184,Hospital - Recovery,0.3261
+Hospital,IC_PatRoom2_Flr_2_Lights,IC_PatRoom2_Flr_2,12.03835694,1.1184,Hospital - Recovery,0.3261
+Hospital,IC_PatRoom3_Mult6_Flr_2_Lights,IC_PatRoom3_Mult6_Flr_2,12.03835694,1.1184,Hospital - Recovery,0.3261
+Hospital,ICU_Flr_2_Lights,ICU_Flr_2,12.03835694,1.1184,Hospital - Recovery,0.3261
+Hospital,Radiology_Flr_4_Lights,Radiology_Flr_4,13.86822164,1.2884,Hospital - Radiology,0.0717
+Hospital,Lab_Flr_3_Lights,Lab_Flr_3,19.14253754,1.7784,Laboratory - For Medical/Industrial/Research,0.3094
+Hospital,Lab_Flr_4_Lights,Lab_Flr_4,19.14253754,1.7784,Laboratory - For Medical/Industrial/Research,0.3094
+Hospital,OR1_Flr_2_Lights,OR1_Flr_2,20.00365034,1.8584,Hospital - Operating Room,0.3261
+Hospital,OR2_Mult5_Flr_2_Lights,OR2_Mult5_Flr_2,20.00365034,1.8584,Hospital - Operating Room,0.3261
+Hospital,OR3_Flr_2_Lights,OR3_Flr_2,20.00365034,1.8584,Hospital - Operating Room,0.3261
+Hospital,OR4_Flr_2_Lights,OR4_Flr_2,20.00365034,1.8584,Hospital - Operating Room,0.3261
+Hospital,ER_Exam1_Mult4_Flr_1_Lights,ER_Exam1_Mult4_Flr_1,23.98629704,2.2284,Hospital - Emergency,0.2918
+Hospital,ER_Trauma1_Flr_1_Lights,ER_Trauma1_Flr_1,23.98629704,2.2284,Hospital - Emergency,0.2918
+Hospital,ER_Exam3_Mult4_Flr_1_Lights,ER_Exam3_Mult4_Flr_1,23.98629704,2.2284,Hospital - Emergency,0.2918
+Hospital,ER_Trauma2_Flr_1_Lights,ER_Trauma2_Flr_1,23.98629704,2.2284,Hospital - Emergency,0.2918
+Hospital,ER_Triage_Mult4_Flr_1_Lights,ER_Triage_Mult4_Flr_1,23.98629704,2.2284,Hospital - Emergency,0.2918
+Large Hotel,Corridor_Flr_3_Lights,Corridor_Flr_3,6.01379675,0.5587,Corridor,0.2428
+Large Hotel,Corridor_Flr_6_Lights,Corridor_Flr_6,6.01379675,0.5587,Corridor,0.2428
+Large Hotel,Laundry_Flr_1_Lights,Laundry_Flr_1,6.330255716,0.5881,Hospital - Laundry,0.3261
+Large Hotel,Storage_Flr_1_Lights,Storage_Flr_1,6.653173029,0.6181,Storage,0.3261
+Large Hotel,Cafe_Flr_1_Lights,Cafe_Flr_1,9.451789737,0.8781,Dining area - for family dining,0.2806
+Large Hotel,Banquet_Flr_6_Lights,Banquet_Flr_6,9.451789737,0.8781,Dining area - for family dining,0.2806
+Large Hotel,Dining_Flr_6_Lights,Dining_Flr_6,9.451789737,0.8781,Dining area - for family dining,0.2806
+Large Hotel,Mech_Flr_1_Lights,Mech_Flr_1,10.09762436,0.9381,Electrical/Mechanical,0.3261
+Large Hotel,Kitchen_Flr_6_Lights,Kitchen_Flr_6,10.52818078,0.9781,Food Preparation,0.3261
+Large Hotel,Basement_Lights,Basement,10.63581988,0.9881,Electrical/Mechanical,0.3261
+Large Hotel,Lobby_Flr_1_Lights,Lobby_Flr_1,11.28165451,1.0481,Lobby,0.2761
+Large Hotel,Room_1_Flr_3_Lights,Room_1_Flr_3,11.45387707,1.0641,Hotel - Hotel Guest Room,0.2333
+Large Hotel,Room_2_Flr_3_Lights,Room_2_Flr_3,11.45387707,1.0641,Hotel - Hotel Guest Room,0.2333
+Large Hotel,Room_3_Mult19_Flr_3_Lights,Room_3_Mult19_Flr_3,11.45387707,1.0641,Hotel - Hotel Guest Room,0.2333
+Large Hotel,Room_4_Mult19_Flr_3_Lights,Room_4_Mult19_Flr_3,11.45387707,1.0641,Hotel - Hotel Guest Room,0.2333
+Large Hotel,Room_5_Flr_3_Lights,Room_5_Flr_3,11.45387707,1.0641,Hotel - Hotel Guest Room,0.2333
+Large Hotel,Room_6_Flr_3_Lights,Room_6_Flr_3,11.45387707,1.0641,Hotel - Hotel Guest Room,0.2333
+Large Hotel,Room_1_Flr_6_Lights,Room_1_Flr_6,11.45387707,1.0641,Hotel - Hotel Guest Room,0.2333
+Large Hotel,Room_2_Flr_6_Lights,Room_2_Flr_6,11.45387707,1.0641,Hotel - Hotel Guest Room,0.2333
+Large Hotel,Room_3_Mult9_Flr_6_Lights,Room_3_Mult9_Flr_6,11.45387707,1.0641,Hotel - Hotel Guest Room,0.2333
+Large Hotel,Retail_1_Flr_1_Lights,Retail_1_Flr_1,14.94138405,1.3881,Retail - Sales area,0.3049
+Large Hotel,Retail_2_Flr_1_Lights,Retail_2_Flr_1,14.94138405,1.3881,Retail - Sales area,0.3049
+Small Hotel,ElevatorCoreFlr1_Lights,ElevatorCoreFlr1,0,0,Storage,0.3261
+Small Hotel,ElevatorCoreFlr2_Lights,ElevatorCoreFlr2,0,0,Storage,0.3261
+Small Hotel,ElevatorCoreFlr3_Lights,ElevatorCoreFlr3,0,0,Storage,0.3261
+Small Hotel,ElevatorCoreFlr4_Lights,ElevatorCoreFlr4,0,0,Storage,0.3261
+Small Hotel,FrontStairsFlr1_Lights,FrontStairsFlr1,4.418585226,0.4105,Stairway,0.3261
+Small Hotel,FrontStairsFlr2_Lights,FrontStairsFlr2,4.418585226,0.4105,Stairway,0.3261
+Small Hotel,FrontStairsFlr3_Lights,FrontStairsFlr3,4.418585226,0.4105,Stairway,0.3261
+Small Hotel,FrontStairsFlr4_Lights,FrontStairsFlr4,4.418585226,0.4105,Stairway,0.3261
+Small Hotel,RearStairsFlr1_Lights,RearStairsFlr1,4.418585226,0.4105,Stairway,0.3261
+Small Hotel,RearStairsFlr2_Lights,RearStairsFlr2,4.418585226,0.4105,Stairway,0.3261
+Small Hotel,RearStairsFlr3_Lights,RearStairsFlr3,4.418585226,0.4105,Stairway,0.3261
+Small Hotel,RearStairsFlr4_Lights,RearStairsFlr4,4.418585226,0.4105,Stairway,0.3261
+Small Hotel,LaundryRoomFlr1_Lights,LaundryRoomFlr1,6.356089101,0.5905,Hospital - Laundry,0.3261
+Small Hotel,FrontStorageFlr1_Lights,FrontStorageFlr1,6.679006414,0.6205,Storage,0.3261
+Small Hotel,FrontStorageFlr2_Lights,FrontStorageFlr2,6.679006414,0.6205,Storage,0.3261
+Small Hotel,FrontStorageFlr3_Lights,FrontStorageFlr3,6.679006414,0.6205,Storage,0.3261
+Small Hotel,FrontStorageFlr4_Lights,FrontStorageFlr4,6.679006414,0.6205,Storage,0.3261
+Small Hotel,RearStorageFlr1_Lights,RearStorageFlr1,6.679006414,0.6205,Storage,0.3261
+Small Hotel,RearStorageFlr2_Lights,RearStorageFlr2,6.679006414,0.6205,Storage,0.3261
+Small Hotel,RearStorageFlr3_Lights,RearStorageFlr3,6.679006414,0.6205,Storage,0.3261
+Small Hotel,RearStorageFlr4_Lights,RearStorageFlr4,6.679006414,0.6205,Storage,0.3261
+Small Hotel,CorridorFlr1_Lights,CorridorFlr1,7.10956283,0.6605,Corridor,0.2428
+Small Hotel,CorridorFlr2_Lights,CorridorFlr2,7.10956283,0.6605,Corridor,0.2428
+Small Hotel,CorridorFlr3_Lights,CorridorFlr3,7.10956283,0.6605,Corridor,0.2428
+Small Hotel,CorridorFlr4_Lights,CorridorFlr4,7.10956283,0.6605,Corridor,0.2428
+Small Hotel,GuestRoom101_Lights,GuestRoom101,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom102_Lights,GuestRoom102,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom103_Lights,GuestRoom103,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom104_Lights,GuestRoom104,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom105_Lights,GuestRoom105,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom201_Lights,GuestRoom201,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom202_205_Lights,GuestRoom202_205,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom206_208_Lights,GuestRoom206_208,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom209_212_Lights,GuestRoom209_212,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom213_Lights,GuestRoom213,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom214_Lights,GuestRoom214,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom215_218_Lights,GuestRoom215_218,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom219_Lights,GuestRoom219,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom220_223_Lights,GuestRoom220_223,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom224_Lights,GuestRoom224,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom301_Lights,GuestRoom301,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom302_305_Lights,GuestRoom302_305,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom306_308_Lights,GuestRoom306_308,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom309_312_Lights,GuestRoom309_312,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom313_Lights,GuestRoom313,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom314_Lights,GuestRoom314,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom315_318_Lights,GuestRoom315_318,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom319_Lights,GuestRoom319,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom320_323_Lights,GuestRoom320_323,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom324_Lights,GuestRoom324,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom401_Lights,GuestRoom401,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom402_405_Lights,GuestRoom402_405,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom406_408_Lights,GuestRoom406_408,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom409_412_Lights,GuestRoom409_412,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom413_Lights,GuestRoom413,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom414_Lights,GuestRoom414,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom415_418_Lights,GuestRoom415_418,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom419_Lights,GuestRoom419,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom420_423_Lights,GuestRoom420_423,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,GuestRoom424_Lights,GuestRoom424,7.60470271,0.7065,Hotel - highway loddging guest room,0.2333
+Small Hotel,EmployeeLoungeFlr1_Lights,EmployeeLoungeFlr1,7.755397455,0.7205,Lounge,0.2428
+Small Hotel,ExerciseCenterFlr1_Lights,ExerciseCenterFlr1,8.078314768,0.7505,Gym - fitness area,0.1087
+Small Hotel,FrontLoungeFlr1_Lights,FrontLoungeFlr1,9.585262226,0.8905,Hotel - hotel lobby,0.1549
+Small Hotel,MechanicalRoomFlr1_Lights,MechanicalRoomFlr1,10.12345775,0.9405,Electrical/Mechanical,0.3261
+Small Hotel,RestroomFlr1_Lights,RestroomFlr1,10.44637506,0.9705,Restrooms,0.2914
+Small Hotel,FrontOfficeFlr1_Lights,FrontOfficeFlr1,11.84568341,1.1005,Office - Enclosed,0.3208
+Small Hotel,MeetingRoomFlr1_Lights,MeetingRoomFlr1,13.13735266,1.2205,conference/meeting/multipurpose,0.2409
+Large Office,Basement_Lights,Basement,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Core_bottom_Lights,Core_bottom,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Core_mid_Lights,Core_mid,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Core_top_Lights,Core_top,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Perimeter_bot_ZN_3_Lights,Perimeter_bot_ZN_3,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Perimeter_bot_ZN_2_Lights,Perimeter_bot_ZN_2,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Perimeter_bot_ZN_1_Lights,Perimeter_bot_ZN_1,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Perimeter_bot_ZN_4_Lights,Perimeter_bot_ZN_4,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Perimeter_mid_ZN_3_Lights,Perimeter_mid_ZN_3,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Perimeter_mid_ZN_2_Lights,Perimeter_mid_ZN_2,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Perimeter_mid_ZN_1_Lights,Perimeter_mid_ZN_1,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Perimeter_mid_ZN_4_Lights,Perimeter_mid_ZN_4,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Perimeter_top_ZN_3_Lights,Perimeter_top_ZN_3,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Perimeter_top_ZN_2_Lights,Perimeter_top_ZN_2,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Perimeter_top_ZN_1_Lights,Perimeter_top_ZN_1,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,Perimeter_top_ZN_4_Lights,Perimeter_top_ZN_4,8.997552718,0.8359,Office - Enclosed,0.3208
+Large Office,,DataCenter_basement_ZN_6,,,,0.3208
+Large Office,,DataCenter_bot_ZN_6,,,,0.3208
+Large Office,,DataCenter_mid_ZN_6,,,,0.3208
+Large Office,,DataCenter_top_ZN_6,,,,0.3208
+Medium Office,Core_bottom_Lights,Core_bottom,8.869462184,0.824,Office - Enclosed,0.3208
+Medium Office,Core_mid_Lights,Core_mid,8.869462184,0.824,Office - Enclosed,0.3208
+Medium Office,Core_top_Lights,Core_top,8.869462184,0.824,Office - Enclosed,0.3208
+Medium Office,Perimeter_top_ZN_3_Lights,Perimeter_top_ZN_3,8.869462184,0.824,Office - Enclosed,0.3208
+Medium Office,Perimeter_top_ZN_2_Lights,Perimeter_top_ZN_2,8.869462184,0.824,Office - Enclosed,0.3208
+Medium Office,Perimeter_top_ZN_1_Lights,Perimeter_top_ZN_1,8.869462184,0.824,Office - Enclosed,0.3208
+Medium Office,Perimeter_top_ZN_4_Lights,Perimeter_top_ZN_4,8.869462184,0.824,Office - Enclosed,0.3208
+Medium Office,Perimeter_bot_ZN_3_Lights,Perimeter_bot_ZN_3,8.869462184,0.824,Office - Enclosed,0.3208
+Medium Office,Perimeter_bot_ZN_2_Lights,Perimeter_bot_ZN_2,8.869462184,0.824,Office - Enclosed,0.3208
+Medium Office,Perimeter_bot_ZN_1_Lights,Perimeter_bot_ZN_1,8.869462184,0.824,Office - Enclosed,0.3208
+Medium Office,Perimeter_bot_ZN_4_Lights,Perimeter_bot_ZN_4,8.869462184,0.824,Office - Enclosed,0.3208
+Medium Office,Perimeter_mid_ZN_3_Lights,Perimeter_mid_ZN_3,8.869462184,0.824,Office - Enclosed,0.3208
+Medium Office,Perimeter_mid_ZN_2_Lights,Perimeter_mid_ZN_2,8.869462184,0.824,Office - Enclosed,0.3208
+Medium Office,Perimeter_mid_ZN_1_Lights,Perimeter_mid_ZN_1,8.869462184,0.824,Office - Enclosed,0.3208
+Medium Office,Perimeter_mid_ZN_4_Lights,Perimeter_mid_ZN_4,8.869462184,0.824,Office - Enclosed,0.3208
+Small Office,Core_ZN_Lights,Core_ZN,9.150400245,0.8501,Office - Enclosed,0.3208
+Small Office,Perimeter_ZN_1_Lights,Perimeter_ZN_1,9.150400245,0.8501,Office - Enclosed,0.3208
+Small Office,Perimeter_ZN_2_Lights,Perimeter_ZN_2,9.150400245,0.8501,Office - Enclosed,0.3208
+Small Office,Perimeter_ZN_3_Lights,Perimeter_ZN_3,9.150400245,0.8501,Office - Enclosed,0.3208
+Small Office,Perimeter_ZN_4_Lights,Perimeter_ZN_4,9.150400245,0.8501,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 1 Pre-Op Room 1_Lights,Floor 1 Pre-Op Room 1,6.033171789,0.5605,Storage,0.3261
+OutPatient HealthCare,Floor 1 Pre-Op Room 2_Lights,Floor 1 Pre-Op Room 2,6.033171789,0.5605,Storage,0.3261
+OutPatient HealthCare,Floor 1 Bio Haz_Lights,Floor 1 Bio Haz,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 1 Med Gas_Lights,Floor 1 Med Gas,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 1 Nurse Janitor_Lights,Floor 1 Nurse Janitor,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 1 Sterile Storage_Lights,Floor 1 Sterile Storage,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 1 Storage_Lights,Floor 1 Storage,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 1 Utility Janitor_Lights,Floor 1 Utility Janitor,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 1 Utility Room_Lights,Floor 1 Utility Room,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 2 Janitor_Lights,Floor 2 Janitor,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 2 Storage 1_Lights,Floor 2 Storage 1,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 2 Storage 2_Lights,Floor 2 Storage 2,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 2 Storage 3_Lights,Floor 2 Storage 3,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 2 Utility_Lights,Floor 2 Utility,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 3 Janitor_Lights,Floor 3 Janitor,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 3 Storage 1_Lights,Floor 3 Storage 1,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 3 Storage 2_Lights,Floor 3 Storage 2,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 3 Undeveloped 1_Lights,Floor 3 Undeveloped 1,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 3 Undeveloped 2_Lights,Floor 3 Undeveloped 2,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 3 Utility_Lights,Floor 3 Utility,6.140810893,0.5705,Storage,0.3261
+OutPatient HealthCare,Floor 1 IT Hall_Lights,Floor 1 IT Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 1 Lobby Hall_Lights,Floor 1 Lobby Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 1 Locker Room Hall_Lights,Floor 1 Locker Room Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 1 MRI Hall_Lights,Floor 1 MRI Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 1 Nurse Hall_Lights,Floor 1 Nurse Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 1 Pre-Op Hall_Lights,Floor 1 Pre-Op Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 1 Reception Hall_Lights,Floor 1 Reception Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 1 Scrub_Lights,Floor 1 Scrub,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 1 Sterile Hall_Lights,Floor 1 Sterile Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 1 Sub-Sterile_Lights,Floor 1 Sub-Sterile,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 1 Utility Hall_Lights,Floor 1 Utility Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 1 Vestibule_Lights,Floor 1 Vestibule,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 2 Exam Hall 1_Lights,Floor 2 Exam Hall 1,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 2 Exam Hall 2_Lights,Floor 2 Exam Hall 2,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 2 Exam Hall 3_Lights,Floor 2 Exam Hall 3,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 2 Exam Hall 4_Lights,Floor 2 Exam Hall 4,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 2 Exam Hall 5_Lights,Floor 2 Exam Hall 5,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 2 Exam Hall 6_Lights,Floor 2 Exam Hall 6,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 2 Office Hall_Lights,Floor 2 Office Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 2 Reception Hall_Lights,Floor 2 Reception Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 2 Work Hall_Lights,Floor 2 Work Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 3 Elevator Hall_Lights,Floor 3 Elevator Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 3 Mechanical Hall_Lights,Floor 3 Mechanical Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 3 Office Hall_Lights,Floor 3 Office Hall,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,NE Stair_Lights,NE Stair,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,NW Elevator_Lights,NW Elevator,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,NW Stair_Lights,NW Stair,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,SW Stair_Lights,SW Stair,6.26136669,0.5817,Corridor,0.2428
+OutPatient HealthCare,Floor 1 Cafe_Lights,Floor 1 Cafe,6.356089101,0.5905,Lobby - for elevator,0.2844
+OutPatient HealthCare,Floor 1 Reception_Lights,Floor 1 Reception,6.356089101,0.5905,Lobby - for elevator,0.2844
+OutPatient HealthCare,Floor 2 Reception_Lights,Floor 2 Reception,6.356089101,0.5905,Lobby - for elevator,0.2844
+OutPatient HealthCare,Floor 1 Nourishment_Lights,Floor 1 Nourishment,8.724149393,0.8105,Hospital - Nurses Station,0.3261
+OutPatient HealthCare,Floor 1 Nurse Station_Lights,Floor 1 Nurse Station,8.724149393,0.8105,Hospital - Nurses Station,0.3261
+OutPatient HealthCare,Floor 2 Nurse Station 1_Lights,Floor 2 Nurse Station 1,8.724149393,0.8105,Hospital - Nurses Station,0.3261
+OutPatient HealthCare,Floor 2 Nurse Station 2_Lights,Floor 2 Nurse Station 2,8.724149393,0.8105,Hospital - Nurses Station,0.3261
+OutPatient HealthCare,Floor 1 Lobby_Lights,Floor 1 Lobby,9.047066705,0.8405,Lobby,0.2761
+OutPatient HealthCare,Floor 3 Physical Therapy 1_Lights,Floor 3 Physical Therapy 1,9.15470581,0.8505,Hospital - Physical Therapy,0.3261
+OutPatient HealthCare,Floor 3 Physical Therapy 2_Lights,Floor 3 Physical Therapy 2,9.15470581,0.8505,Hospital - Physical Therapy,0.3261
+OutPatient HealthCare,Floor 1 Lobby Toilet_Lights,Floor 1 Lobby Toilet,9.908179539,0.9205,Restrooms,0.2914
+OutPatient HealthCare,Floor 1 MRI Toilet_Lights,Floor 1 MRI Toilet,9.908179539,0.9205,Restrooms,0.2914
+OutPatient HealthCare,Floor 1 Nurse Toilet_Lights,Floor 1 Nurse Toilet,9.908179539,0.9205,Restrooms,0.2914
+OutPatient HealthCare,Floor 1 Pre-Op Toilet_Lights,Floor 1 Pre-Op Toilet,9.908179539,0.9205,Restrooms,0.2914
+OutPatient HealthCare,Floor 2 Conference Toilet_Lights,Floor 2 Conference Toilet,9.908179539,0.9205,Restrooms,0.2914
+OutPatient HealthCare,Floor 2 Reception Toilet_Lights,Floor 2 Reception Toilet,9.908179539,0.9205,Restrooms,0.2914
+OutPatient HealthCare,Floor 2 Work Toilet_Lights,Floor 2 Work Toilet,9.908179539,0.9205,Restrooms,0.2914
+OutPatient HealthCare,Floor 3 Lounge Toilet_Lights,Floor 3 Lounge Toilet,9.908179539,0.9205,Restrooms,0.2914
+OutPatient HealthCare,Floor 3 Office Toilet_Lights,Floor 3 Office Toilet,9.908179539,0.9205,Restrooms,0.2914
+OutPatient HealthCare,Floor 3 Physical Therapy Toilet_Lights,Floor 3 Physical Therapy Toilet,9.908179539,0.9205,Restrooms,0.2914
+OutPatient HealthCare,Floor 1 Locker Room_Lights,Floor 1 Locker Room,10.87693148,1.0105,Hospital  - Lounge/Recreation,0.2705
+OutPatient HealthCare,Floor 1 Lounge_Lights,Floor 1 Lounge,10.87693148,1.0105,Hospital  - Lounge/Recreation,0.2705
+OutPatient HealthCare,Floor 2 Lounge_Lights,Floor 2 Lounge,10.87693148,1.0105,Hospital  - Lounge/Recreation,0.2705
+OutPatient HealthCare,Floor 3 Locker_Lights,Floor 3 Locker,10.87693148,1.0105,Hospital  - Lounge/Recreation,0.2705
+OutPatient HealthCare,Floor 3 Lounge_Lights,Floor 3 Lounge,10.87693148,1.0105,Hospital  - Lounge/Recreation,0.2705
+OutPatient HealthCare,Floor 1 Dictation_Lights,Floor 1 Dictation,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 1 Dressing Room_Lights,Floor 1 Dressing Room,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 1 Humid_Lights,Floor 1 Humid,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 1 IT Room_Lights,Floor 1 IT Room,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 1 Office_Lights,Floor 1 Office,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 1 Scheduling_Lights,Floor 1 Scheduling,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 2 Dictation_Lights,Floor 2 Dictation,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 2 Office_Lights,Floor 2 Office,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 2 Scheduling 1_Lights,Floor 2 Scheduling 1,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 2 Scheduling 2_Lights,Floor 2 Scheduling 2,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 2 Work_Lights,Floor 2 Work,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 3 Dressing Room_Lights,Floor 3 Dressing Room,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 3 Humid_Lights,Floor 3 Humid,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 3 Office_Lights,Floor 3 Office,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 3 Work_Lights,Floor 3 Work,11.30748789,1.0505,Office - Enclosed,0.3208
+OutPatient HealthCare,Floor 1 PACU_Lights,Floor 1 PACU,11.73804431,1.0905,Hospital - Recovery,0.3261
+OutPatient HealthCare,Floor 1 Recovery Room_Lights,Floor 1 Recovery Room,11.73804431,1.0905,Hospital - Recovery,0.3261
+OutPatient HealthCare,Floor 1 Step Down_Lights,Floor 1 Step Down,11.73804431,1.0905,Hospital - Recovery,0.3261
+OutPatient HealthCare,Floor 2 Conference_Lights,Floor 2 Conference,12.59915714,1.1705,conference/meeting/multipurpose,0.2409
+OutPatient HealthCare,Floor 1 MRI Control Room_Lights,Floor 1 MRI Control Room,13.56790908,1.2605,Hospital - Radiology,0.0717
+OutPatient HealthCare,Floor 1 MRI Room_Lights,Floor 1 MRI Room,13.56790908,1.2605,Hospital - Radiology,0.0717
+OutPatient HealthCare,Floor 2 X-Ray_Lights,Floor 2 X-Ray,13.56790908,1.2605,Hospital - Radiology,0.0717
+OutPatient HealthCare,Floor 1 Anesthesia_Lights,Floor 1 Anesthesia,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 1 Clean_Lights,Floor 1 Clean,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 1 Clean Work_Lights,Floor 1 Clean Work,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 1 Electrical Room_Lights,Floor 1 Electrical Room,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 1 Elevator Pump Room_Lights,Floor 1 Elevator Pump Room,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 1 Soil_Lights,Floor 1 Soil,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 1 Soil Hold_Lights,Floor 1 Soil Hold,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 1 Soil Work_Lights,Floor 1 Soil Work,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 2 Exam 1_Lights,Floor 2 Exam 1,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 2 Exam 2_Lights,Floor 2 Exam 2,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 2 Exam 3_Lights,Floor 2 Exam 3,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 2 Exam 4_Lights,Floor 2 Exam 4,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 2 Exam 5_Lights,Floor 2 Exam 5,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 2 Exam 6_Lights,Floor 2 Exam 6,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 2 Exam 7_Lights,Floor 2 Exam 7,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 2 Exam 8_Lights,Floor 2 Exam 8,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 2 Exam 9_Lights,Floor 2 Exam 9,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 3 Mechanical_Lights,Floor 3 Mechanical,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 3 Treatment_Lights,Floor 3 Treatment,17.76583414,1.6505,Hospital - Exam/treatment,0.3261
+OutPatient HealthCare,Floor 1 Operating Room 1_Lights,Floor 1 Operating Room 1,19.70333802,1.8305,Hospital - Operating Room,0.3261
+OutPatient HealthCare,Floor 1 Operating Room 2_Lights,Floor 1 Operating Room 2,19.70333802,1.8305,Hospital - Operating Room,0.3261
+OutPatient HealthCare,Floor 1 Operating Room 3_Lights,Floor 1 Operating Room 3,19.70333802,1.8305,Hospital - Operating Room,0.3261
+OutPatient HealthCare,Floor 1 Procedure Room_Lights,Floor 1 Procedure Room,23.68598487,2.2005,Hospital - Emergency,0.2918
+Quick Service Restaurant,Dining_Lights,Dining,8.993247153,0.8355,Dining area - for family dining,0.2806
+Quick Service Restaurant,Kitchen_Lights,Kitchen,10.0696382,0.9355,Food Preparation,0.3261
+Full Service Restaurant,Dining_Lights,Dining,9.064288962,0.8421,Dining area - for family dining,0.2806
+Full Service Restaurant,Kitchen_Lights,Kitchen,10.14821474,0.9428,Food Preparation,0.3261
+Stand-alone Retail,Back_Space_Lights,Back_Space,6.653173029,0.6181,Storage,0.3261
+Stand-alone Retail,Front_Entry_Lights,Front_Entry,8.396926516,0.7801,Lobby,0.2761
+Stand-alone Retail,Core_Retail_Lights,Core_Retail,17.95527897,1.6681,Retail - Sales area,0.3049
+Stand-alone Retail,Point_Of_Sale_Lights,Point_Of_Sale,17.95527897,1.6681,Retail - Sales area,0.3049
+Stand-alone Retail,Front_Retail_Lights,Front_Retail,17.95527897,1.6681,Retail - Sales area,0.3049
+Strip Mall,LGstore2_Lights,LGstore2,12.74124076,1.1837,Sales area,0.3049
+Strip Mall,SMstore5_Lights,SMstore5,12.74124076,1.1837,Sales area,0.3049
+Strip Mall,SMstore6_Lights,SMstore6,12.74124076,1.1837,Sales area,0.3049
+Strip Mall,SMstore7_Lights,SMstore7,12.74124076,1.1837,Sales area,0.3049
+Strip Mall,SMstore8_Lights,SMstore8,12.74124076,1.1837,Sales area,0.3049
+Strip Mall,SMstore2_Lights,SMstore2,14.24818822,1.3237,Sales area,0.3049
+Strip Mall,SMstore3_Lights,SMstore3,14.24818822,1.3237,Sales area,0.3049
+Strip Mall,SMstore4_Lights,SMstore4,14.24818822,1.3237,Sales area,0.3049
+Strip Mall,LGstore1_Lights,LGstore1,16.49676911,1.5326,Sales area,0.3049
+Strip Mall,SMstore1_Lights,SMstore1,16.49676911,1.5326,Sales area,0.3049
+Primary School,Corridor_Pod_1_ZN_1_FLR_1_Lights,Corridor_Pod_1_ZN_1_FLR_1,5.578934769,0.5183,Corridor,0.2428
+Primary School,Corridor_Pod_2_ZN_1_FLR_1_Lights,Corridor_Pod_2_ZN_1_FLR_1,5.578934769,0.5183,Corridor,0.2428
+Primary School,Corridor_Pod_3_ZN_1_FLR_1_Lights,Corridor_Pod_3_ZN_1_FLR_1,5.578934769,0.5183,Corridor,0.2428
+Primary School,Main_Corridor_ZN_1_FLR_1_Lights,Main_Corridor_ZN_1_FLR_1,5.578934769,0.5183,Corridor,0.2428
+Primary School,Cafeteria_ZN_1_FLR_1_Lights,Cafeteria_ZN_1_FLR_1,5.630601539,0.5231,Dining area,0.3097
+Primary School,Gym_ZN_1_FLR_1_Lights,Gym_ZN_1_FLR_1,6.384075268,0.5931,Gym - fitness area,0.1087
+Primary School,Lobby_ZN_1_FLR_1_Lights,Lobby_ZN_1_FLR_1,8.321579143,0.7731,Lobby,0.2761
+Primary School,Mech_ZN_1_FLR_1_Lights,Mech_ZN_1_FLR_1,8.859774664,0.8231,Electrical/Mechanical,0.3261
+Primary School,Bath_ZN_1_FLR_1_Lights,Bath_ZN_1_FLR_1,9.182691977,0.8531,Restrooms,0.2914
+Primary School,Kitchen_ZN_1_FLR_1_Lights,Kitchen_ZN_1_FLR_1,9.290331081,0.8631,Food Preparation,0.3261
+Primary School,Offices_ZN_1_FLR_1_Lights,Offices_ZN_1_FLR_1,10.58200033,0.9831,Office - Enclosed,0.3208
+Primary School,Library_Media_Center_ZN_1_FLR_1_Lights,Library_Media_Center_ZN_1_FLR_1,11.33547406,1.0531,conference/meeting/multipurpose,0.2409
+Primary School,Corner_Class_1_Pod_1_ZN_1_FLR_1_Lights,Corner_Class_1_Pod_1_ZN_1_FLR_1,11.98130869,1.1131,Classroom/Lecture/Training,0.3086
+Primary School,Mult_Class_1_Pod_1_ZN_1_FLR_1_Lights,Mult_Class_1_Pod_1_ZN_1_FLR_1,11.98130869,1.1131,Classroom/Lecture/Training,0.3086
+Primary School,Corner_Class_2_Pod_1_ZN_1_FLR_1_Lights,Corner_Class_2_Pod_1_ZN_1_FLR_1,11.98130869,1.1131,Classroom/Lecture/Training,0.3086
+Primary School,Mult_Class_2_Pod_1_ZN_1_FLR_1_Lights,Mult_Class_2_Pod_1_ZN_1_FLR_1,11.98130869,1.1131,Classroom/Lecture/Training,0.3086
+Primary School,Corner_Class_1_Pod_2_ZN_1_FLR_1_Lights,Corner_Class_1_Pod_2_ZN_1_FLR_1,11.98130869,1.1131,Classroom/Lecture/Training,0.3086
+Primary School,Mult_Class_1_Pod_2_ZN_1_FLR_1_Lights,Mult_Class_1_Pod_2_ZN_1_FLR_1,11.98130869,1.1131,Classroom/Lecture/Training,0.3086
+Primary School,Corner_Class_2_Pod_2_ZN_1_FLR_1_Lights,Corner_Class_2_Pod_2_ZN_1_FLR_1,11.98130869,1.1131,Classroom/Lecture/Training,0.3086
+Primary School,Mult_Class_2_Pod_2_ZN_1_FLR_1_Lights,Mult_Class_2_Pod_2_ZN_1_FLR_1,11.98130869,1.1131,Classroom/Lecture/Training,0.3086
+Primary School,Corner_Class_1_Pod_3_ZN_1_FLR_1_Lights,Corner_Class_1_Pod_3_ZN_1_FLR_1,11.98130869,1.1131,Classroom/Lecture/Training,0.3086
+Primary School,Mult_Class_1_Pod_3_ZN_1_FLR_1_Lights,Mult_Class_1_Pod_3_ZN_1_FLR_1,11.98130869,1.1131,Classroom/Lecture/Training,0.3086
+Primary School,Corner_Class_2_Pod_3_ZN_1_FLR_1_Lights,Corner_Class_2_Pod_3_ZN_1_FLR_1,11.98130869,1.1131,Classroom/Lecture/Training,0.3086
+Primary School,Mult_Class_2_Pod_3_ZN_1_FLR_1_Lights,Mult_Class_2_Pod_3_ZN_1_FLR_1,11.98130869,1.1131,Classroom/Lecture/Training,0.3086
+Primary School,Computer_Class_ZN_1_FLR_1_Lights,Computer_Class_ZN_1_FLR_1,11.98130869,1.1131,Classroom/Lecture/Training,0.3086
+Secondary School,Corridor_Pod_1_ZN_1_FLR_1_Lights,Corridor_Pod_1_ZN_1_FLR_1,5.804976888,0.5393,Corridor,0.2428
+Secondary School,Corridor_Pod_1_ZN_1_FLR_2_Lights,Corridor_Pod_1_ZN_1_FLR_2,5.804976888,0.5393,Corridor,0.2428
+Secondary School,Corridor_Pod_2_ZN_1_FLR_1_Lights,Corridor_Pod_2_ZN_1_FLR_1,5.804976888,0.5393,Corridor,0.2428
+Secondary School,Corridor_Pod_2_ZN_1_FLR_2_Lights,Corridor_Pod_2_ZN_1_FLR_2,5.804976888,0.5393,Corridor,0.2428
+Secondary School,Corridor_Pod_3_ZN_1_FLR_1_Lights,Corridor_Pod_3_ZN_1_FLR_1,5.804976888,0.5393,Corridor,0.2428
+Secondary School,Corridor_Pod_3_ZN_1_FLR_2_Lights,Corridor_Pod_3_ZN_1_FLR_2,5.804976888,0.5393,Corridor,0.2428
+Secondary School,Main_Corridor_ZN_1_FLR_1_Lights,Main_Corridor_ZN_1_FLR_1,5.804976888,0.5393,Corridor,0.2428
+Secondary School,Main_Corridor_ZN_1_FLR_2_Lights,Main_Corridor_ZN_1_FLR_2,5.804976888,0.5393,Corridor,0.2428
+Secondary School,Cafeteria_ZN_1_FLR_1_Lights,Cafeteria_ZN_1_FLR_1,5.956748025,0.5534,Dining area,0.3097
+Secondary School,Gym_ZN_1_FLR_1_Lights,Gym_ZN_1_FLR_1,6.710221754,0.6234,Gym - fitness area,0.1087
+Secondary School,Aux_Gym_ZN_1_FLR_1_Lights,Aux_Gym_ZN_1_FLR_1,6.710221754,0.6234,Gym - fitness area,0.1087
+Secondary School,Auditorium_ZN_1_FLR_1_Lights,Auditorium_ZN_1_FLR_1,7.463695483,0.6934,Audience/Seating Area - Permanent - for auditorium,0.1902
+Secondary School,Lobby_ZN_1_FLR_1_Lights,Lobby_ZN_1_FLR_1,8.647725629,0.8034,Lobby,0.2761
+Secondary School,Lobby_ZN_1_FLR_2_Lights,Lobby_ZN_1_FLR_2,8.647725629,0.8034,Lobby,0.2761
+Secondary School,Mech_ZN_1_FLR_1_Lights,Mech_ZN_1_FLR_1,9.18592115,0.8534,Electrical/Mechanical,0.3261
+Secondary School,Mech_ZN_1_FLR_2_Lights,Mech_ZN_1_FLR_2,9.18592115,0.8534,Electrical/Mechanical,0.3261
+Secondary School,Bathrooms_ZN_1_FLR_1_Lights,Bathrooms_ZN_1_FLR_1,9.508838462,0.8834,Restrooms,0.2914
+Secondary School,Bathrooms_ZN_1_FLR_2_Lights,Bathrooms_ZN_1_FLR_2,9.508838462,0.8834,Restrooms,0.2914
+Secondary School,Kitchen_ZN_1_FLR_1_Lights,Kitchen_ZN_1_FLR_1,9.616477567,0.8934,Food Preparation,0.3261
+Secondary School,Offices_ZN_1_FLR_1_Lights,Offices_ZN_1_FLR_1,10.90814682,1.0134,Office - Enclosed,0.3208
+Secondary School,Offices_ZN_1_FLR_2_Lights,Offices_ZN_1_FLR_2,10.90814682,1.0134,Office - Enclosed,0.3208
+Secondary School,LIBRARY_MEDIA_CENTER_ZN_1_FLR_2_Lights,LIBRARY_MEDIA_CENTER_ZN_1_FLR_2,11.66162055,1.0834,conference/meeting/multipurpose,0.2409
+Secondary School,Corner_Class_1_Pod_1_ZN_1_FLR_1_Lights,Corner_Class_1_Pod_1_ZN_1_FLR_1,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Corner_Class_1_Pod_1_ZN_1_FLR_2_Lights,Corner_Class_1_Pod_1_ZN_1_FLR_2,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Mult_Class_1_Pod_1_ZN_1_FLR_1_Lights,Mult_Class_1_Pod_1_ZN_1_FLR_1,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Mult_Class_1_Pod_1_ZN_1_FLR_2_Lights,Mult_Class_1_Pod_1_ZN_1_FLR_2,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Corner_Class_2_Pod_1_ZN_1_FLR_1_Lights,Corner_Class_2_Pod_1_ZN_1_FLR_1,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Corner_Class_2_Pod_1_ZN_1_FLR_2_Lights,Corner_Class_2_Pod_1_ZN_1_FLR_2,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Mult_Class_2_Pod_1_ZN_1_FLR_1_Lights,Mult_Class_2_Pod_1_ZN_1_FLR_1,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Mult_Class_2_Pod_1_ZN_1_FLR_2_Lights,Mult_Class_2_Pod_1_ZN_1_FLR_2,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Corner_Class_1_Pod_2_ZN_1_FLR_1_Lights,Corner_Class_1_Pod_2_ZN_1_FLR_1,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Corner_Class_1_Pod_2_ZN_1_FLR_2_Lights,Corner_Class_1_Pod_2_ZN_1_FLR_2,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Mult_Class_1_Pod_2_ZN_1_FLR_1_Lights,Mult_Class_1_Pod_2_ZN_1_FLR_1,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Mult_Class_1_Pod_2_ZN_1_FLR_2_Lights,Mult_Class_1_Pod_2_ZN_1_FLR_2,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Corner_Class_2_Pod_2_ZN_1_FLR_1_Lights,Corner_Class_2_Pod_2_ZN_1_FLR_1,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Corner_Class_2_Pod_2_ZN_1_FLR_2_Lights,Corner_Class_2_Pod_2_ZN_1_FLR_2,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Mult_Class_2_Pod_2_ZN_1_FLR_1_Lights,Mult_Class_2_Pod_2_ZN_1_FLR_1,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Mult_Class_2_Pod_2_ZN_1_FLR_2_Lights,Mult_Class_2_Pod_2_ZN_1_FLR_2,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Corner_Class_1_Pod_3_ZN_1_FLR_1_Lights,Corner_Class_1_Pod_3_ZN_1_FLR_1,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Corner_Class_1_Pod_3_ZN_1_FLR_2_Lights,Corner_Class_1_Pod_3_ZN_1_FLR_2,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Mult_Class_1_Pod_3_ZN_1_FLR_1_Lights,Mult_Class_1_Pod_3_ZN_1_FLR_1,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Mult_Class_1_Pod_3_ZN_1_FLR_2_Lights,Mult_Class_1_Pod_3_ZN_1_FLR_2,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Corner_Class_2_Pod_3_ZN_1_FLR_1_Lights,Corner_Class_2_Pod_3_ZN_1_FLR_1,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Corner_Class_2_Pod_3_ZN_1_FLR_2_Lights,Corner_Class_2_Pod_3_ZN_1_FLR_2,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Mult_Class_2_Pod_3_ZN_1_FLR_1_Lights,Mult_Class_2_Pod_3_ZN_1_FLR_1,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Secondary School,Mult_Class_2_Pod_3_ZN_1_FLR_2_Lights,Mult_Class_2_Pod_3_ZN_1_FLR_2,12.30745517,1.1434,Classroom/Lecture/Training,0.3086
+Warehouse,Bulk Storage Area Lights,Zone3 Bulk Storage,6.22046383,0.5779,Warehouse - medium/bulky material storage,0.2935
+Warehouse,Fine Storage Area Lights,Zone2 Fine Storage,10.20311068,0.9479,Warehouse - Fine Material Storage,0.3261
+Warehouse,Office Lights,Zone1 Office,10.6821047,0.9924,Office - Enclosed,0.3208
