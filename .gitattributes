@@ -1,2 +1,5 @@
 # Keep the archived 2015 files byte-for-byte as they were.
 legacy/2015/** -text
+
+# Keep prototype models byte for byte, so the checksums in manifest.csv stay valid.
+input_files/prototypes/**/*.idf -text

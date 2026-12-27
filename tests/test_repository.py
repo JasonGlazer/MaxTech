@@ -1,5 +1,6 @@
 """Checks that hold before any measure is ported."""
 
+import csv
 import hashlib
 import importlib
 import pkgutil
@@ -11,6 +12,7 @@ import maxtech
 
 ROOT = Path(__file__).resolve().parents[1]
 LEGACY = ROOT / "legacy" / "2015"
+PROTOTYPES = ROOT / "input_files" / "prototypes"
 
 
 class RepositoryTests(unittest.TestCase):
@@ -22,6 +24,15 @@ class RepositoryTests(unittest.TestCase):
             with self.subTest(name):
                 actual = hashlib.sha256((LEGACY / name).read_bytes()).hexdigest()
                 self.assertEqual(actual, expected)
+
+    def test_prototypes_match_manifest(self):
+        with open(PROTOTYPES / "manifest.csv", newline="", encoding="utf-8") as source:
+            expected = {row["file"]: row["sha256"] for row in csv.DictReader(source)}
+        actual = {
+            path.relative_to(PROTOTYPES).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
+            for path in PROTOTYPES.rglob("*.idf")
+        }
+        self.assertEqual(actual, expected)
 
     def test_all_modules_import(self):
         for module in pkgutil.walk_packages(maxtech.__path__, "maxtech."):

@@ -13,6 +13,7 @@ code. No measures have been ported yet, so the new package does not do anything.
 | Folder or file | Contents |
 |---|---|
 | `legacy/2015/` | The original Python 2 scripts and supporting files, unchanged |
+| `input_files/prototypes/` | PNNL prototype models by release, code edition and building, with a list of checksums |
 | `src/maxtech/measures/` | One module per measure |
 | `src/maxtech/baselines/` | One module per modification to the prototype models |
 | `src/maxtech/hvac/` | HVAC functions shared between measures |
@@ -23,10 +24,12 @@ code. No measures have been ported yet, so the new package does not do anything.
 | `src/maxtech/results.py` | Results database |
 | `src/maxtech/reports.py` | Tables and charts |
 | `tests/` | Automated checks |
+| `tools/add_prototypes.py` | Copies prototype models into `input_files` and lists them |
 | `docs/project-plan.md` | The project plan: approach, phases, decisions and risks |
 | `docs/porting-map.md` | Where each original function will go |
 
-Models, weather files and simulation outputs are not kept in this repository.
+Generated models, weather files and simulation outputs are not kept in this repository.
+The prototype models take up about 1.2 GB of disk space.
 
 ## Setup
 
