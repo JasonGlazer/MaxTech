@@ -3,7 +3,8 @@
 The scripts and supporting files used for ASHRAE 1651-RP, unchanged. They are the
 reference that the new code is checked against, so please don't edit them.
 
-They need Python 2.7, eppy 0.46 and EnergyPlus 8.3, and contain folder paths for the
+They need Python 2.7, eppy r0.464a or later (r0.46 has a bug that leaves branches out of
+plant loops, eppy issue #21) and EnergyPlus 8.3, and contain folder paths for the
 computers used at the time. They do not run on Python 3.
 
 | File | Purpose |

@@ -1,8 +1,15 @@
 # ASHRAE 1651-RP Update: Project Plan
 
-Draft 2, December 26, 2026. No analysis work has started.
+Draft 3, December 26, 2026. The original scripts are being rerun to check them against the archive (section 7). No other analysis work has started.
 
-**Changes from draft 1**
+**Changes from draft 2**
+
+- Added the results so far of rerunning the original 2015 scripts, including the eppy version they need.
+- Phase 1 now compares new scripts with a working rerun of the originals, with known exceptions listed.
+- PNNL release R3 has been found on this computer.
+- Prototype models are now kept in the repository, in `input_files/prototypes`.
+
+**Changes from draft 1 to draft 2**
 
 - The Python 3 port and restructuring now come first (Phase 1).
 - New Phase 2 recreates the report's tables and figures in Python with Plotly.
@@ -111,7 +118,7 @@ Releases found on PNNL's web page and archived copies of it:
 
 **What still has to be confirmed in Phase 0**
 
-- **Obtaining R2 and R3.** PNNL's page offers only R4. The Internet Archive holds some earlier files, but complete coverage has not been checked. If files are missing, ask PNNL for them.
+- **Obtaining R2.** PNNL's page offers only R4. The Internet Archive holds some earlier files, but complete coverage has not been checked. If files are missing, ask PNNL for them. R3 is already in hand for the 2013, 2016 and 2019 editions.
 - **Whether R2 changed the 2013 models** or only added the 2016 edition and new cities. If only the cities changed, step 2a shows no effect and can be dropped.
 - **Any further releases** not visible in the archived pages.
 
@@ -169,8 +176,12 @@ New exhibits, not in the original report: change by EnergyPlus version, change b
 | Original 17 weather files | In the EnergyPlus 8.3 install |
 | EnergyPlus 8.3 to 26.2 | All 24 full releases installed, in `D:\EnergyPlusVersions` and on C: |
 | Version converters, 8.3 to 26.2 | All found on this computer |
+| Prototypes as used in 2015 (R1) | All 272, as the archived `BASE-orig` files: converted to 8.3 and lightly edited by the script. Of the untouched PNNL originals, only Secondary School in Chicago has been found |
+| Intermediate prototypes (R3) | 16 buildings, 19 cities, editions 2013, 2016 and 2019, with PNNL's results, in `D:\energycodes-prototypes` |
+| Intermediate prototypes (R2) | Not yet obtained |
 | Current prototypes (R4) | Available from PNNL; not yet downloaded |
-| Intermediate prototypes (R2, R3) | Not yet obtained |
+| Complete 2015 run packages | Input files, results and logs for every case, in `F:\arc\2016-12-22`. All 68,634 input files are identical to the published archive |
+| Working rerun of the original scripts | In `F:\MaxTech-work` (section 7) |
 
 ## 7. Findings that shape the plan
 
@@ -195,7 +206,37 @@ Any rule needs a guard: never make a building worse than its new baseline. The r
 
 **Some failures are silent.** The LED lighting measure makes no change if it can't find a zone in its table. The new scripts must stop with an error instead.
 
-**Transformer size depends on the previous run.** Most measures resize transformers from the previous simulation's peak power. The archive has the input files but not every output, so this value must be excluded from file comparisons or recovered from the archived files.
+**Transformer size depends on the previous run.** Most measures resize transformers from the previous simulation's peak power. The 2015 run packages on F: include those outputs, so the value can be reproduced and compared like any other.
+
+### Rerunning the original 2015 scripts
+
+**Question:** does the original script still create the archived input files?
+
+**Method.** The unmodified script logic runs in Python 2.7. Each EnergyPlus run is replaced by that case's 2015 output, so the script makes its own selections and transformer sizes. Every file created is compared with the archive, ignoring only line endings.
+
+**Results on the evening of December 26, 2026** (296 of 1,632 cases; the rest are still running)
+
+| Files | Count | Explanation |
+|---|---|---|
+| Identical to the archive | 14,236 | All 16 building types and all six scenarios, but few cases yet for Scenarios 1 to 5 |
+| Different | 70 | Hospital daylighting, Scenario 0, four cities |
+| In the archive but not created | 30 | Leftover files in one case, Strip Mall in Vancouver |
+
+The selection and results spreadsheets match in every finished case, apart from the computer name and folder columns.
+
+**eppy must include the fix for issue #21.** The script needs **eppy r0.464a (January 13, 2015) or later**, not r0.46 as the project notes say. In r0.46, `makeplantloop` and `makecondenserloop` leave the inlet and outlet branches out of the `BranchList` objects. The script has a commented-out workaround, with a note that r0.464a fixed the problem. With plain r0.46, the ground source heat pump, chilled beam, radiant and some other HVAC files come out wrong, without any error. No copy of r0.464a has been found, so the rerun uses r0.46 with four lines corrected in `hvacbuilder.py`, which reproduces the archived files. The new code needs a test that every loop's branch lists include the inlet and outlet branches.
+
+**Exact comparisons of angles make results depend on rounding.** The daylighting and light shelf measures test for values such as `tilt == 90` and `azimuth != 0`. Tiny rounding differences then decide which windows and rooms count. Two consequences:
+
+- The new scripts must compare angles with a tolerance.
+- **The 2015 results are not consistent with each other.** Two corner patient rooms (`PatRoom5` on floors 3 and 4) have the same geometry in all 17 Hospital models. In Scenario 0 they get daylighting controls in six cities (Baltimore, Chicago, Fairbanks, Helena, Memphis and Vancouver) and not in the other eleven. The rerun gives the eleven-city version. Rounding is the likely cause, but this has not been proven. The effect on energy use has not been measured, and it carries into later measures wherever the daylighting option was selected.
+
+**One archived case contains leftovers.** Scenario 0 Strip Mall in Vancouver has 76 input files, of which 30 come from an earlier run with an extra baseline step, `FixStPtMnSZRH`, that the final script does not have. Its results spreadsheets use only the 46 correct files. Leave the 30 out of comparisons and counts.
+
+**Not covered by the rerun**
+
+- The first file in each case, `BASE-orig`, which is made from PNNL's models. The one case that could be tested, Secondary School in Chicago, matches: all 2,266 objects.
+- The lighting schedules for daylighting by fixture. They come from illuminance maps that the 2015 runs deleted, so the archived schedules were used.
 
 ## 8. Work phases
 
@@ -203,24 +244,26 @@ Any rule needs a guard: never make a building worse than its new baseline. The r
 - Create a working folder on F: (about 1,087 GB free) for models and outputs. C: has only about 10 GB free. Code stays in `D:\repos\MaxTech`.
 - Make no changes anywhere under the archived project folder, including new files. Copy inputs out of it before working on them.
 - Fix the versions of Python and libraries.
-- Obtain prototype releases R2, R3 and R4 with their weather files. This can continue during Phases 1 to 3.
+- Obtain prototype releases R2 and R4, and the weather files for all releases. Add the models to `input_files/prototypes`. This can continue during Phases 1 to 3.
 - Record the source and checksum of every input.
 
-**Done when:** the inputs for Phases 1 to 3 are catalogued, and R2 and R3 are either in hand or requested from PNNL.
+**Done when:** the inputs for Phases 1 to 3 are catalogued, and R2 is either in hand or requested from PNNL.
 
 ### Phase 1: Port and restructure the scripts
 Still producing 8.3 files. Port first and restructure second, so any difference has one cause.
 
-1. Port with no change in logic, starting with one simple measure (exterior lighting) and one difficult one (DX cooling).
-2. For each archived case, apply the measure to the same starting file and compare the result with the archived file, object by object. **No simulations are needed for this.**
-3. Compare numbers with a tolerance, because Python 2 and 3 write them differently. Handle transformer capacity separately.
-4. Port the option selection and results scripts, and check them against the archived results.
-5. Restructure into the layout in section 9, rerunning the same comparisons after each change.
-6. Build the runner and test it on a small set of 8.3 cases.
+1. Finish the rerun of the original scripts (section 7) and keep it as the reference for the port.
+2. Port with no change in logic, starting with one simple measure (exterior lighting) and one difficult one (DX cooling).
+3. For each archived case, apply the measure to the same starting file and compare the result with the archived file, object by object. **No simulations are needed for this.**
+4. Compare numbers with a tolerance, because Python 2 and 3 write them differently. Read transformer peak power from the 2015 run packages.
+5. Port the option selection and results scripts, and check them against the archived results.
+6. Restructure into the layout in section 9, rerunning the same comparisons after each change.
+7. Replace exact angle comparisons with a tolerance as a separate, recorded change, because it will alter some Hospital files.
+8. Build the runner and test it on a small set of 8.3 cases.
 
-The archived script is dated December 2015, while the Scenario 0 input files date from August 2015. Some mismatches may be real script changes, not porting errors.
+The archived script is the one that made the archived files: apart from the license header, it matches the copy saved with each scenario's August 2015 runs, except for the scenario number. Mismatches in the port are therefore porting errors, apart from the exceptions in section 7.
 
-**Done when:** all 14,031 Scenario 0 files and the archived selections are reproduced, or each difference is explained.
+**Done when:** all 14,031 Scenario 0 files and the archived selections are reproduced, apart from the 30 leftover files, or each difference is explained.
 
 ### Phase 2: Recreate the report's tables and figures
 Uses the archived results, so it needs no simulations. It can start once the results scripts are ported.
@@ -291,7 +334,7 @@ This is likely the largest and least predictable phase.
 | 3. Baselines | Runner from Phase 1 |
 | 4. Version sensitivity | Phase 3 |
 | 5. Measures in 26.2 | Phases 1 and 3; best after 4 |
-| 6. Prototype updates | Phases 1 and 5; R2 and R3 obtained |
+| 6. Prototype updates | Phases 1 and 5; R2 obtained or dropped |
 | 7. New study | Phase 6 |
 | 8. Reporting | Phases 2 and 7 |
 
@@ -314,7 +357,9 @@ The folders are set up in `D:\repos\MaxTech`; `docs/porting-map.md` shows where 
 | Version conversion (to be added) | Steps models through the EnergyPlus converters and records every message |
 | `tests/` | File comparisons, unit tests per measure, published-value checks, and a short simulation set |
 
-Keep the eppy library for the port, since the originals were built on it. Consider alternatives only after the port is proven.
+Prototype models are in `input_files/prototypes`, sorted by release, code edition and building, with a list of sources and checksums.
+
+Keep the eppy library for the port, since the originals were built on it. Use a current release, and test its loop branch lists (issue #21). Consider alternatives only after the port is proven.
 
 ## 10. Quality checks
 
@@ -383,7 +428,9 @@ Based on timing runs on this computer (12-core Ryzen 9 3900X), 12 simulations at
 
 | Risk | Response |
 |---|---|
-| Intermediate prototype files can't be found | Check the Internet Archive early and ask PNNL; if R2 or R3 is missing, combine those steps and say so |
+| Release R2 can't be found | Check the Internet Archive early and ask PNNL; if it is missing, combine steps 2a and 2b and say so |
+| The archive has flaws that look like porting errors | Use the exceptions found by the rerun (section 7) and add to them as they are found |
+| Rounding changes which rooms or windows a measure affects | Compare angles with a tolerance, and test buildings with identical geometry for identical treatment |
 | Version effects are blamed on the engine when the converter caused them | Compare inputs before and after conversion for each flagged step |
 | The subset misses an effect in other buildings | Compare with the full 272-baseline change from Phase 3 |
 | Porting takes longer than expected and holds up everything | Start Phases 2 and 3 as soon as the results scripts and runner work |
@@ -398,12 +445,13 @@ Based on timing runs on this computer (12-core Ryzen 9 3900X), 12 simulations at
 ## 14. First tasks
 
 1. Create the working folder and catalogue the archived inputs.
-2. Look for the R2 and R3 prototype files, and ask PNNL for any that are missing.
-3. Build the file comparison tool that checks new files against the archive.
-4. Port exterior lighting and DX cooling, and check them against the archive.
-5. Port the remaining measures and baseline modifications, then the selection and results scripts.
-6. Restructure, keeping the comparisons passing.
-7. Load the archived results and recreate the first exhibits: Tables E1 to E3 and Figure E6.
+2. Finish the rerun of the original scripts and explain any new differences.
+3. Look for the R2 prototype files, and ask PNNL for any that are missing.
+4. Turn the rerun's comparison into a tool that checks new files against the archive.
+5. Port exterior lighting and DX cooling, and check them against the archive.
+6. Port the remaining measures and baseline modifications, then the selection and results scripts.
+7. Restructure, keeping the comparisons passing.
+8. Load the archived results and recreate the first exhibits: Tables E1 to E3 and Figure E6.
 
 ## Sources
 
